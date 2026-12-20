@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="48" role="img" aria-label="All icons (128)">
-<title>All icons (128)</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="48" role="img" aria-label="All icons (143)">
+<title>All icons (143)</title>
 <style>
 :root{--ink:#24252c;--icon:#545763;--accent:#b7790b;--number:#976207}
 @media(prefers-color-scheme:dark){:root{--ink:#ececf0;--icon:#bec1cb;--accent:#f4c36e;--number:#e7b86a}}
@@ -25,11 +25,11 @@ text{font:550 15px -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",Hel
 <svg x="43.42105%" y="50%" width="1" height="1" overflow="visible">
 <g class="group"><g class="mark"><svg x="-13" y="-13" width="26" height="26" viewBox="0 0 24 24" class="nav1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" overflow="visible"><g data-p="bot" style="transform-box:view-box;transform-origin:12px 19.5px"><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></g><g data-p="mid" style="transform-box:view-box;transform-origin:12px 14.5px"><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/></g><g data-p="top" style="transform-box:view-box;transform-origin:12px 7px"><path data-p="topUp" d="M2 7a1 1 0 0 1 .6-.92L11.17 2.18a2 2 0 0 1 1.66 0l8.58 3.91a1 1 0 0 1 .59.91"/><path data-p="topLo" d="M2 7a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 7"/></g><g data-p="drop" style="transform-box:view-box;transform-origin:12px 7px" opacity="0"><path d="M2 7a1 1 0 0 1 .6-.92L11.17 2.18a2 2 0 0 1 1.66 0l8.58 3.91a1 1 0 0 1 .59.91"/><path d="M2 7a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 7"/></g></svg><svg x="-13" y="-13" width="26" height="26" viewBox="0 0 24 24" class="still" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" overflow="visible"><g data-p="bot" style="transform-box:view-box;transform-origin:12px 19.5px"><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></g><g data-p="mid" style="transform-box:view-box;transform-origin:12px 14.5px"><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/></g><g data-p="top" style="transform-box:view-box;transform-origin:12px 7px"><path data-p="topUp" d="M2 7a1 1 0 0 1 .6-.92L11.17 2.18a2 2 0 0 1 1.66 0l8.58 3.91a1 1 0 0 1 .59.91"/><path data-p="topLo" d="M2 7a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 7"/></g><g data-p="drop" style="transform-box:view-box;transform-origin:12px 7px" opacity="0"><path d="M2 7a1 1 0 0 1 .6-.92L11.17 2.18a2 2 0 0 1 1.66 0l8.58 3.91a1 1 0 0 1 .59.91"/><path d="M2 7a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 7"/></g></svg></g>
 <g class="full">
-<text x="-7.75" y="5">All icons</text><text class="count" x="57.25" y="-1">128</text>
+<text x="-7.75" y="5">All icons</text><text class="count" x="57.25" y="-1">143</text>
 <svg x="-7.75" y="12" width="60" height="2" overflow="hidden"><rect class="trace" width="100%" height="1.5"/></svg>
 </g>
 <g class="compact">
-<text x="-5" y="4">Icons</text><text class="count" x="29" y="-1">128</text>
+<text x="-5" y="4">Icons</text><text class="count" x="29" y="-1">143</text>
 <svg x="-5" y="9" width="30" height="2" overflow="hidden"><rect class="trace" width="100%" height="1.5"/></svg>
 </g></g>
 </svg></svg>

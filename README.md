@@ -19,7 +19,7 @@
 </picture>
 
 <!-- nav:start -->
-<p align="center"><a href="https://patton174.github.io/vulpes-icons/"><img src="./docs/images/nav-site-en.svg" width="13%" height="48" alt="Website"></a><a href="./ICONS.md"><img src="./docs/images/nav-all-en.svg" width="19%" height="48" alt="All icons (128)"></a><a href="https://github.com/patton174/vulpes-icons-skill"><img src="./docs/images/nav-make-en.svg" width="21%" height="48" alt="Make your own"></a><a href="./CONTRIBUTING.md"><img src="./docs/images/nav-join-en.svg" width="19%" height="48" alt="Contribute"></a><a href="./README.zh-CN.md"><img src="./docs/images/nav-lang-en.svg" width="13%" height="48" alt="中文"></a></p>
+<p align="center"><a href="https://patton174.github.io/vulpes-icons/"><img src="./docs/images/nav-site-en.svg" width="13%" height="48" alt="Website"></a><a href="./ICONS.md"><img src="./docs/images/nav-all-en.svg" width="19%" height="48" alt="All icons (143)"></a><a href="https://github.com/patton174/vulpes-icons-skill"><img src="./docs/images/nav-make-en.svg" width="21%" height="48" alt="Make your own"></a><a href="./CONTRIBUTING.md"><img src="./docs/images/nav-join-en.svg" width="19%" height="48" alt="Contribute"></a><a href="./README.zh-CN.md"><img src="./docs/images/nav-lang-en.svg" width="13%" height="48" alt="中文"></a></p>
 <!-- nav:end -->
 
 </div>

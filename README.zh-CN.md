@@ -19,7 +19,7 @@
 </picture>
 
 <!-- nav:start -->
-<p align="center"><a href="https://patton174.github.io/vulpes-icons/"><img src="./docs/images/nav-site-zh.svg" width="13%" height="48" alt="官网"></a><a href="./ICONS.md"><img src="./docs/images/nav-all-zh.svg" width="19%" height="48" alt="图标库 (128)"></a><a href="https://github.com/patton174/vulpes-icons-skill"><img src="./docs/images/nav-make-zh.svg" width="21%" height="48" alt="自己做"></a><a href="./CONTRIBUTING.zh-CN.md"><img src="./docs/images/nav-join-zh.svg" width="19%" height="48" alt="参与贡献"></a><a href="./README.md"><img src="./docs/images/nav-lang-zh.svg" width="13%" height="48" alt="English"></a></p>
+<p align="center"><a href="https://patton174.github.io/vulpes-icons/"><img src="./docs/images/nav-site-zh.svg" width="13%" height="48" alt="官网"></a><a href="./ICONS.md"><img src="./docs/images/nav-all-zh.svg" width="19%" height="48" alt="图标库 (143)"></a><a href="https://github.com/patton174/vulpes-icons-skill"><img src="./docs/images/nav-make-zh.svg" width="21%" height="48" alt="自己做"></a><a href="./CONTRIBUTING.zh-CN.md"><img src="./docs/images/nav-join-zh.svg" width="19%" height="48" alt="参与贡献"></a><a href="./README.md"><img src="./docs/images/nav-lang-zh.svg" width="13%" height="48" alt="English"></a></p>
 <!-- nav:end -->
 
 </div>

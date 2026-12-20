@@ -9,17 +9,17 @@ export const GROUPS = [
   {
     id: 'actions',
     title: 'Actions',
-    names: ['check', 'x', 'plus', 'minus', 'copy', 'save', 'trash-2', 'pencil', 'pen-line', 'search-sparkles', 'funnel', 'list-filter', 'sliders-horizontal', 'settings', 'share-2', 'link', 'paperclip', 'pin', 'bookmark', 'send', 'play', 'pause', 'wand-sparkles', 'sparkles', 'zap', 'wrench']
+    names: ['check', 'x', 'plus', 'minus', 'copy', 'save', 'trash-2', 'pencil', 'pen-line', 'search-sparkles', 'funnel', 'list-filter', 'sliders-horizontal', 'settings', 'share-2', 'link', 'paperclip', 'pin', 'bookmark', 'tags', 'flag', 'send', 'play', 'pause', 'wand-sparkles', 'sparkles', 'zap', 'wrench']
   },
   {
     id: 'status',
     title: 'Status & time',
-    names: ['info', 'circle-help', 'circle-check', 'circle-x', 'circle-exclamation-point', 'circle-slash', 'triangle-exclamation-point', 'bell', 'loader-circle', 'activity', 'heart-pulse', 'clock', 'calendar', 'calendar-clock']
+    names: ['info', 'circle-help', 'circle-check', 'circle-x', 'circle-exclamation-point', 'circle-slash', 'circle-dot', 'triangle-exclamation-point', 'bell', 'loader-circle', 'activity', 'heart-pulse', 'clock', 'history', 'hourglass', 'calendar', 'calendar-clock']
   },
   {
     id: 'files',
     title: 'Files & writing',
-    names: ['file-text', 'file-plus', 'file-diff', 'files', 'folder-open', 'archive', 'box', 'book-open', 'book-marked', 'notebook-text', 'notebook-pen', 'library-big', 'bold', 'italic', 'strikethrough', 'heading-2', 'quote', 'highlighter', 'layers', 'image', 'list-checks', 'list-tree']
+    names: ['file-text', 'file-plus', 'file-diff', 'files', 'folder-open', 'archive', 'box', 'book-open', 'book-marked', 'book-copy', 'book-check', 'notebook-text', 'notebook-pen', 'library-big', 'type', 'bold', 'italic', 'strikethrough', 'heading-2', 'hash', 'quote', 'highlighter', 'layers', 'image', 'list-checks', 'list-tree']
   },
   {
     id: 'people',
@@ -29,12 +29,12 @@ export const GROUPS = [
   {
     id: 'interface',
     title: 'Interface',
-    names: ['menu', 'ellipsis', 'panel-left', 'panel-right', 'columns-2', 'square', 'keyboard', 'monitor', 'terminal', 'eye', 'eye-off', 'lock', 'lock-open', 'key-round', 'sun', 'moon', 'languages', 'house']
+    names: ['menu', 'menu-fold', 'ellipsis', 'panel-left', 'panel-right', 'columns-2', 'square', 'keyboard', 'monitor', 'terminal', 'eye', 'eye-off', 'lock', 'lock-open', 'key-round', 'shield-check', 'sun', 'moon', 'palette', 'languages', 'house']
   },
   {
     id: 'objects',
     title: 'Objects & places',
-    names: ['earth', 'globe', 'map-pin', 'camera', 'chart-column', 'graph-ring', 'rocket', 'lightbulb', 'plug', 'stethoscope']
+    names: ['earth', 'globe', 'map-pin', 'map', 'waypoints', 'anchor', 'camera', 'chart-column', 'graph-ring', 'rocket', 'lightbulb', 'plug', 'stethoscope']
   }
 ]
 
