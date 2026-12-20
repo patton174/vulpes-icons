@@ -1,0 +1,25 @@
+{
+  "base": "v0.2.1",
+  "title": ["写作工具里的小故事", "Small stories for writing tools"],
+  "summary": [
+    "沙漏翻过来漏完一轮沙，锚沉到底又被拉上来。这次新增了 14 个写作用得上的图标，从排版、大纲到伏笔、审稿，每个都演一件小事；社区还贡献了一个会收起来的菜单。",
+    "Flip the hourglass and let the sand run out, or drop the anchor and haul it back up. Fourteen new icons for writing tools, from type and outlines to foreshadowing and review, each act out a small story, and a community contributor adds a menu that folds away."
+  ],
+  "icons": {
+    "lucide/hourglass": ["沙漏", "沙漏翻过来，沙子从细腰漏下去，在底下堆成一小撮。", "The hourglass flips over and the sand runs through its waist into a small heap."],
+    "lucide/anchor": ["锚点", "锚沉到底歪向一边，被拉上来后吊着晃几下才停稳。", "The anchor sinks and tips over, then is hauled up and swings until it settles."],
+    "lucide/history": ["历史记录", "外圈倒转一整圈，分针倒转两圈，时针慢半拍跟上。", "The ring turns back a full circle while the minute hand spins back twice and the hour hand follows."],
+    "lucide/type": ["排版", "T 缩小一号，底脚左右试试对齐，再一级一级放大回来。", "The T drops a size, tries its foot left and right, then steps back up."],
+    "lucide/map": ["地图", "两侧折页合上，再一页一页展开，每次都多翻一点再回来。", "Both side panels fold in, then open one at a time, each a little too far."],
+    "lucide/hash": ["编号", "两道横线像计数器一样往下滚两格，斜线跟着一沉一弹。", "The two bars roll down two notches like a counter while the slants dip and spring back."],
+    "lucide/book-copy": ["一摞书", "书摞翘起来往桌上一磕，两本书就对齐了。", "The stack tips up and is knocked on the table until both books line up."],
+    "lucide/tags": ["标签", "前面的标签被拨了一下，绕着小孔来回晃，后面那张慢半拍。", "The front tag is flicked and swings on its hole; the one behind follows half a beat late."],
+    "lucide/flag": ["旗帜", "旗面卷起，整面旗往下一插，再迎风展开飘两下。", "The cloth furls, the flag is planted, then it snaps open and waves twice."],
+    "lucide/palette": ["调色板", "四个颜料点挤到中间混成一团，再弹回原位。", "The four dots crowd into one blob in the middle, then burst back to their places."],
+    "lucide/waypoints": ["路线", "小点沿着路线一站一站跳过去，到站的圆圈跟着鼓一下。", "A dot hops from stop to stop, drawing the route; each circle thumps as it arrives."],
+    "lucide/shield-check": ["安全检查", "旧勾收掉，扫描线从盾牌顶上扫到底，勾重新画出来。", "The tick is taken off, a scan line sweeps the shield, and the tick is drawn again."],
+    "lucide/book-check": ["已存档", "一行字掉进书里，书被压得一沉，那行字折成新的勾。", "A line of text drops into the book and folds into a new tick."],
+    "lucide/circle-dot": ["当前状态", "中间的点跑到圈上绕一整圈，把外圈重新画出来，再回到中间。", "The dot runs out to the ring and once round it, drawing it again, then pops back in."],
+    "lucide/menu-fold": ["收起菜单", "上下两道线收拢到中间，三条叠成一条，再弹开。", "The top and bottom lines fold into the middle one, then spring back apart."]
+  }
+}
